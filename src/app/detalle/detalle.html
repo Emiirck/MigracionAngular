@@ -1,0 +1,27 @@
+<div class="detalle-container">
+  @if (pelicula) {
+    <div class="pelicula-detalle">
+      <button class="btn btn-secondary" routerLink="/peliculas">← Volver</button>
+      
+      <div class="contenido">
+        <div class="imagen-container">
+          <img [src]="pelicula.imagen" [alt]="pelicula.titulos" class="imagen-principal" />
+        </div>
+        
+        <div class="info-container">
+          <h1>{{ pelicula.titulos }}</h1>
+          <p class="id-info"><strong>ID Película:</strong> {{ pelicula.id }}</p>
+          <div class="detalles-section">
+            <h3>Detalles</h3>
+            <p class="descripcion">{{ pelicula.detalles }}</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  } @else {
+    <div class="sin-pelicula">
+      <p>Película no encontrada</p>
+      <a routerLink="/peliculas" class="btn btn-primary">Volver a Películas</a>
+    </div>
+  }
+</div>

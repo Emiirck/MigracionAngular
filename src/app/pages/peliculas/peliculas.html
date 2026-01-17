@@ -1,0 +1,16 @@
+<h1>Super Cines</h1>
+
+<div class="container">
+<div class="row">
+@for (item of peliculas; track $index) {
+  <div class="card" style="width: 18rem">
+    <img [src]="item.imagen" alt="..." />
+    <div class="card-body">
+      <h5 class="card-title">{{ item.titulos }}</h5>
+      <p class="card-text">{{ item.detalles }}</p>
+      <a routerLink="/detalle/{{item.id}}" class="btn btn-primary">Ver Detalles</a>
+    </div>
+  </div>
+}
+</div>
+</div>
